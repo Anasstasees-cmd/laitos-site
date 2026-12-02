@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="assets/figma/logo-dark.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЛайтОС - студия автосвета</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=clean-map-20261201" />
+  </head>
+  <body>
+    <div id="custom-cursor" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="ЛайтОС">
+        <img class="logo-white" src="assets/figma/logo-white.png" alt="ЛайтОС" />
+        <img class="logo-dark" src="assets/figma/logo-dark.png" alt="" aria-hidden="true" />
+      </a>
+      <nav class="top-nav" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#process">Процесс работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-contact">
+        <a href="tel:+79857000111">+7 (985) 700-01-11</a>
+        <span>г. Москва, ул. Киевская 14</span>
+      </div>
+      <a class="btn btn-dark header-cta" href="#quiz">Рассчитать стоимость</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню">☰</button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" data-hero-media aria-hidden="true">
+          <img class="hero-photo" src="assets/figma/hero-figma-current.png" alt="" decoding="async" fetchpriority="high" />
+          <video class="hero-video" autoplay loop muted playsinline preload="none" poster="assets/figma/hero-figma-current.png"></video>
+        </div>
+        <div class="headlight headlight-left" aria-hidden="true"></div>
+        <div class="headlight headlight-right" aria-hidden="true"></div>
+        <div class="light-beam beam-left" aria-hidden="true"></div>
+        <div class="light-beam beam-right" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p>Профессиональная установка LED / Bi-LED линз и&nbsp;модернизация фар под ключ с гарантией</p>
+          <h1>Сделаем свет фар <br />ярче за 1 день</h1>
+        </div>
+        <aside class="mini-quiz" aria-label="Быстрый расчет">
+          <form class="hero-quiz" novalidate>
+            <div class="mini-top">
+              <h2>Узнайте цену за 1 минуту</h2>
+              <div class="quiz-meta">
+                <span>4 вопроса → точный расчёт</span>
+                <b><span data-quiz-step>01</span><span>/04</span></b>
+              </div>
+            </div>
+            <div class="progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+            <div class="quiz-step is-active" data-step="1">
+              <div class="mini-question">
+                <h3>Что хотите сделать?</h3>
+                <p>Выберите основную услугу</p>
+              </div>
+              <div class="mini-options">
+                <button type="button" data-option="service"><span>Установка Bi-LED / LED</span><small>от 20 000 ₽</small></button>
+                <button type="button" data-option="service"><span>Ретрофит под ключ</span><small>от 20 000 ₽</small></button>
+                <button type="button" data-option="service"><span>Реставрация и полировка</span><small>от 1 500 ₽</small></button>
+                <button type="button" data-option="service"><span>Регулировка и защита</span><small>от 2 000 ₽</small></button>
+              </div>
+              <button class="btn btn-dark wide quiz-next-btn" type="button">Далее</button>
+            </div>
+
+            <div class="quiz-step" data-step="2">
+              <div class="mini-question">
+                <h3>Выберите ваш автомобиль</h3>
+                <p>Выберите марку, модель и год автомобиля</p>
+              </div>
+              <label class="quiz-field full"><span>Марка и модель</span><input type="text" name="car" placeholder="Например: Toyota Camry, BMW 3" /></label>
+              <div class="quiz-field-row">
+                <label class="quiz-field year-picker"><span>Год выпуска</span><input type="text" name="year" inputmode="numeric" maxlength="4" placeholder="Выберите год" autocomplete="off" /><button class="year-toggle" type="button" aria-label="Выбрать год"></button><div class="year-menu" hidden></div></label>
+                <label class="quiz-field quiz-select"><span>Пробег, тыс. км</span><select name="mileage"><option value="">Примерно</option><option>до 50 000</option><option>50 000 - 100 000</option><option>100 000 - 200 000</option><option>более 200 000</option></select></label>
+              </div>
+              <div class="quiz-actions"><button class="btn btn-muted quiz-prev-btn" type="button">Назад</button><button class="btn btn-dark quiz-next-btn" type="button">Далее</button></div>
+            </div>
+
+            <div class="quiz-step" data-step="3">
+              <div class="mini-question">
+                <h3>Объем работы</h3>
+                <p>Сколько фар нужно обработать?</p>
+              </div>
+              <div class="mini-options">
+                <button type="button" data-option="scope"><span>Одна фара</span><small>Точечный ремонт</small></button>
+                <button type="button" data-option="scope"><span>Обе фары (комплект)</span><small>Стандарт и лучший результат</small></button>
+                <button type="button" data-option="scope"><span>Фары + задние фонари</span><small>Полное обновление оптики</small></button>
+                <button type="button" data-option="scope"><span>Полный комплект</span><small>Всё освещение за один визит</small></button>
+              </div>
+              <div class="quiz-actions"><button class="btn btn-muted quiz-prev-btn" type="button">Назад</button><button class="btn btn-dark quiz-next-btn" type="button">Далее</button></div>
+            </div>
+
+            <div class="quiz-step" data-step="4">
+              <div class="mini-question">
+                <h3>Куда отправить расчет?</h3>
+                <p>Менеджер уточнит детали и пришлет вам финальную стоимость</p>
+              </div>
+              <label class="quiz-field full"><span>Введите ваше имя</span><input type="text" name="name" placeholder="Например: Иван" /></label>
+              <div class="quiz-field-row">
+                <label class="quiz-field"><span>Введите номер для связи</span><input type="tel" name="phone" inputmode="tel" autocomplete="tel" value="+7 " placeholder="+7 (___) ___-__-__" /></label>
+                <label class="quiz-field quiz-select"><span>Мессенджер</span><select name="messenger"><option>Telegram</option><option>WhatsApp</option><option>Звонок</option></select></label>
+              </div>
+              <div class="quiz-actions"><button class="btn btn-muted quiz-prev-btn" type="button">Назад</button><button class="btn btn-dark quiz-submit-btn" type="submit">Получить расчет</button></div>
+              <p class="quiz-consent">Демонстрационный квиз: данные не отправляются. Используйте вымышленные имя и телефон.</p>
+            </div>
+
+            <div class="quiz-step quiz-success" data-step="success">
+              <div class="success-icon" aria-hidden="true"></div>
+              <span>Демонстрация квиза</span>
+              <h3>Квиз пройден!</h3>
+              <p>Это демонстрационная версия. Данные не отправляются и не сохраняются.</p>
+            </div>
+          </form>
+        </aside>
+      </section>
+
+      <section class="section split" id="problems">
+        <div class="section-title sticky-title">
+          <p>[ Знакомые проблемы? ]</p>
+          <h2>Если узнали хотя бы одну - мы знаем как это исправить</h2>
+        </div>
+        <div class="cards problems-grid">
+          <article class="number-card"><b>01</b><h3>Тусклый свет</h3><p>Дорога освещается слабо, ночью приходится напрягать зрение</p></article>
+          <article class="number-card"><b>02</b><h3>Выгорание линз</h3><p>Со временем линзы выгорают, свет становится тусклым и&nbsp;желтоватым</p></article>
+          <article class="number-card"><b>03</b><h3>Помутневшие фары</h3><p>Стекло со временем мутнеет из-за&nbsp;песка и&nbsp;реагентов</p></article>
+          <article class="number-card"><b>04</b><h3>Фары слепят встречных</h3><p>Неправильная регулировка света ослепляет встречный поток</p></article>
+          <article class="number-card"><b>05</b><h3>Плохая видимость ночью</h3><p>Слабый световой пучок снижает видимость и&nbsp;безопасность ночью</p></article>
+          <article class="number-card"><b>06</b><h3>Повреждения фар</h3><p>Трещины в&nbsp;корпусе пропускают влагу и&nbsp;ухудшают состояние фары</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-head right-label">
+          <h2>Все виды работ с автомобильной оптикой в одном месте</h2>
+          <p>[ Услуги ]</p>
+        </div>
+        <div class="services">
+          <div class="service-main">
+            <article class="service-feature">
+              <div class="badge">
+                <svg class="badge-star" viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M15.06 3.67c0.39-0.8 1.49-0.8 1.88 0l3.44 6.98c0.15 0.3 0.43 0.5 0.76 0.55l7.7 1.12c0.87 0.13 1.22 1.2 0.59 1.81l-5.57 5.43c-0.24 0.23-0.35 0.57-0.29 0.9l1.32 7.67c0.15 0.86-0.76 1.52-1.54 1.11l-6.88-3.62c-0.3-0.15-0.65-0.15-0.95 0l-6.88 3.62c-0.78 0.41-1.69-0.25-1.54-1.11l1.32-7.67c0.06-0.33-0.05-0.67-0.29-0.9l-5.57-5.43c-0.63-0.61-0.28-1.68 0.59-1.81l7.7-1.12c0.33-0.05 0.61-0.25 0.76-0.55l3.44-6.98z" />
+                </svg>
+                <span>Популярная услуга</span>
+              </div>
+              <h3>Установка <br />Bi-LED / LED линз</h3>
+              <p>Заменяем устаревшую оптику на современные LED / Bi-LED модули. Яркость в 2 раза выше, чёткая граница пучка, белый свет - с гарантией 1 год</p>
+              <strong>От 20 000 ₽</strong>
+              <a class="btn btn-dark wide" href="#quiz">Рассчитать стоимость</a>
+            </article>
+            <article class="price-panel">
+              <p>[ Детальный прайс ]</p>
+              <dl>
+                <div><dt>Ксенон / галоген <span>без адаптива</span></dt><dd>20 000 ₽</dd></div>
+                <div><dt>Ксенон с адаптивом</dt><dd>23 000 ₽</dd></div>
+                <div><dt>Галоген рефлектор <span>врезка</span></dt><dd>25 000 ₽</dd></div>
+                <div><dt>Фары с интеллектом <span>без адаптива</span></dt><dd>30 000 ₽</dd></div>
+              </dl>
+            </article>
+          </div>
+          <article class="service-card"><h3>Ретрофит фар под ключ</h3><p>Комплексная модернизация оптики под ключ. Bi-LED + замена стекла + герметизация - результат лучше заводского</p><strong>От 20 000 ₽ <span>под ключ</span></strong><div class="service-details" aria-hidden="true"><div class="service-details-inner"><div class="service-price-group service-description"><h5>Что входит в ретрофит под ключ:</h5><ul><li>Демонтаж фары с автомобиля</li><li>Вскрытие корпуса (термошкаф или механически)</li><li>Установка Bi-LED или LED модуля</li><li>Замена стекла если нужно</li><li>Герметизация корпуса</li><li>Монтаж обратно на автомобиль</li><li>Регулировка угла пучка по ГОСТ</li><li>Проверка на стенде</li></ul><p>Гарантия - 1 год на все выполненные работы</p><p>Срок выполнения - 1 день</p></div></div></div><div class="service-actions"><button class="service-toggle" type="button" aria-expanded="false">Подробнее</button><a class="service-calc" href="#quiz">Рассчитать стоимость</a></div></article>
+          <article class="service-card"><h3>Полировка и реставрация</h3><p>Возвращаем прозрачность помутневшим фарам. Полировка, восстановление стёкол, устранение запотевания</p><strong>От 1 500 ₽ <span>за фару</span></strong><div class="service-details" aria-hidden="true"><div class="service-details-inner"><div class="service-price-group"><h5>Все сегменты</h5><dl><div><dt>Полировка</dt><dd>от 1 500 ₽ за 1 шт</dd></div><div><dt>Восстановление стёкол фар</dt><dd>от 12 000 ₽ за 1 шт</dd></div></dl></div></div></div><div class="service-actions"><button class="service-toggle" type="button" aria-expanded="false">Подробнее</button><a class="service-calc" href="#quiz">Рассчитать стоимость</a></div></article>
+          <article class="service-card small"><h3>Замена стекол фар</h3><p>Оригинал или аналог под вашу марку. Герметизация в комплекте</p><strong>От 5 000 ₽</strong><div class="service-details" aria-hidden="true"><div class="service-details-inner"><div class="service-price-group"><h5>Эконом сегмент</h5><dl><div><dt>Разборная фара</dt><dd>5 000 ₽</dd></div><div><dt>Неразборная, замена всего</dt><dd>6 000 ₽</dd></div><div><dt>Неразборная, с сохранением стекла</dt><dd>8 000 ₽</dd></div></dl></div><div class="service-price-group"><h5>Бизнес сегмент</h5><dl><div><dt>Разборная фара</dt><dd>6 000 ₽</dd></div><div><dt>Неразборная, замена всего</dt><dd>7 000 ₽</dd></div><div><dt>Неразборная, с сохранением стекла</dt><dd>9 000 ₽</dd></div></dl></div><div class="service-price-group"><h5>Премиум сегмент</h5><dl><div><dt>Неразборная, замена всего</dt><dd>8 000 ₽</dd></div><div><dt>Неразборная, с сохранением стекла</dt><dd>10 000 ₽</dd></div></dl></div></div></div><div class="service-actions"><button class="service-toggle" type="button" aria-expanded="false">Подробнее</button><a class="service-calc" href="#quiz">Рассчитать стоимость</a></div></article>
+          <article class="service-card small"><h3>Регулировка и защита</h3><p>Настройка угла пучка по ГОСТ. Бронирование плёнкой от сколов</p><strong>От 2 000 ₽</strong><div class="service-details" aria-hidden="true"><div class="service-details-inner"><div class="service-price-group"><h5>Все сегменты</h5><dl><div><dt>Регулировка света</dt><dd>2 000 ₽</dd></div><div><dt>Бронирование плёнкой</dt><dd>8 000 ₽</dd></div><div><dt>Ремонт ДХО</dt><dd>от 5 000 ₽ за 1 шт</dd></div></dl></div></div></div><div class="service-actions"><button class="service-toggle" type="button" aria-expanded="false">Подробнее</button><a class="service-calc" href="#quiz">Рассчитать стоимость</a></div></article>
+          <article class="service-card small"><h3>Тюнинг и антихром</h3><p>Окраска масок, антихром элементов оптики - индивидуально под ваш авто</p><strong>От 6 000 ₽ <span>за шт</span></strong><div class="service-details" aria-hidden="true"><div class="service-details-inner"><div class="service-price-group"><h5>Все сегменты</h5><dl><div><dt>Антихром индивидуально + бронь</dt><dd>от 6 000 ₽ за 1 шт</dd></div></dl></div></div></div><div class="service-actions"><button class="service-toggle" type="button" aria-expanded="false">Подробнее</button><a class="service-calc" href="#quiz">Рассчитать стоимость</a></div></article>
+        </div>
+      </section>
+
+      <section class="section portfolio-section" id="portfolio">
+        <div class="section-head reverse portfolio-head">
+          <p>[ Примеры работ ]</p>
+          <h2>Наши работы <br />с фото до и после</h2>
+        </div>
+        <div class="portfolio-showcase">
+          <article class="portfolio-case">
+            <h3 data-portfolio-title></h3>
+            <div class="portfolio-case-list">
+              <div class="portfolio-case-section">
+                <h4>С чем пришли</h4>
+                <p data-portfolio-problem></p>
+              </div>
+              <div class="portfolio-case-section">
+                <h4>Что сделали</h4>
+                <p data-portfolio-work></p>
+              </div>
+              <div class="portfolio-case-section">
+                <h4>Результат</h4>
+                <p data-portfolio-result></p>
+              </div>
+            </div>
+          </article>
+          <div class="portfolio-media">
+            <img data-portfolio-image src="" alt="" />
+            <div class="portfolio-photo-arrows" aria-label="Переключить фото кейса">
+              <button class="portfolio-photo-arrow" type="button" data-portfolio-photo-prev aria-label="Предыдущее фото"></button>
+              <button class="portfolio-photo-arrow next" type="button" data-portfolio-photo-next aria-label="Следующее фото"></button>
+            </div>
+          </div>
+          <div class="portfolio-controls">
+            <p><span data-portfolio-current>01</span> / <span data-portfolio-total>07</span></p>
+            <div>
+              <button class="portfolio-case-arrow prev" type="button" data-portfolio-prev aria-label="Предыдущий кейс"></button>
+              <button class="portfolio-case-arrow next" type="button" data-portfolio-next aria-label="Следующий кейс"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split" id="benefits">
+        <div class="section-title sticky-title">
+          <p>[ Преимущества ]</p>
+          <h2>6 причин <br />приехать именно к нам</h2>
+        </div>
+        <div class="benefits-grid">
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-1.svg" alt="" /></i><h3>Гарантия 1 год</h3><p>Даем годовую гарантию на все виды работ</p></article>
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-2.svg" alt="" /></i><h3>Сделаем за 1 день</h3><p>Принимаем автомобиль сегодня — возвращаем уже завтра</p></article>
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-3.svg" alt="" /></i><h3>Всё в наличии</h3><p>Линзы, стекла и комплектующие всегда на складе</p></article>
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-4.svg" alt="" /></i><h3>Только проверенные бренды</h3><p>Только проверенные бренды: Aozoom, Viper, MTF</p></article>
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-5.svg" alt="" /></i><h3>Проходите техосмотр без проблем</h3><p>Точная регулировка фар по ГОСТ на профессиональном стенде</p></article>
+          <article><i aria-hidden="true"><img src="assets/figma/benefit-icon-6.svg" alt="" /></i><h3>Фиксированная цена после осмотра</h3><p>После осмотра называем точную цену — без скрытых доплат</p></article>
+        </div>
+      </section>
+
+      <section class="quiz-block" id="quiz">
+        <h2>Узнайте цену за 1 минуту</h2>
+        <form class="quiz-panel big-quiz" novalidate>
+          <div class="quiz-line">
+            <span>4 вопроса - точный расчёт для вашего автомобиля</span>
+            <b><span data-quiz-step>01</span><span>/04</span></b>
+          </div>
+          <div class="quiz-bar progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+          <div class="quiz-step is-active" data-step="1">
+            <div class="quiz-heading">
+              <h3>Что хотите сделать?</h3>
+              <p>Выберите основную услугу - от этого зависит базовая стоимость</p>
+            </div>
+            <div class="quiz-options">
+              <button type="button" data-option="service"><strong>Установка Bi-LED / LED</strong><em>от 20 000 ₽</em><span>Свет в 2-3 раза ярче. Чёткая граница пучка - не слепит встречных</span></button>
+              <button type="button" data-option="service"><strong>Ретрофит фар под ключ</strong><em>от 20 000 ₽</em><span>Полная замена оптики: линзы, стёкла, герметизация. Результат лучше заводского</span></button>
+              <button type="button" data-option="service"><strong>Реставрация и полировка</strong><em>от 1 500 ₽</em><span>Возвращаем прозрачность стёклам. Убираем помутнение, трещины и запотевание</span></button>
+              <button type="button" data-option="service"><strong>Регулировка и защита</strong><em>от 2 000 ₽</em><span>Настройка пучка по ГОСТ + бронирование плёнкой. Проходите ТО с первого раза</span></button>
+              <button type="button" data-option="service"><strong>Замена стёкол / корпуса</strong><em>от 5 000 ₽</em><span>Оригинал или аналог под вашу марку. Герметизация в комплекте</span></button>
+              <button type="button" data-option="service"><strong>Тюнинг и антихром</strong><em>от 6 000 ₽</em><span>Покраска масок, антихром элементов оптики. Индивидуально под ваш автомобиль</span></button>
+            </div>
+            <button class="btn btn-dark quiz-next big-quiz-next" type="button">Далее</button>
+          </div>
+
+          <div class="quiz-step" data-step="2">
+            <div class="quiz-heading">
+              <h3>Выберите ваш автомобиль</h3>
+              <p>Выберите марку, модель и год автомобиля</p>
+            </div>
+            <label class="quiz-field full">
+              <span>Марка и модель</span>
+              <input type="text" name="car" placeholder="Например: Toyota Camry, BMW 3" />
+            </label>
+            <div class="quiz-field-row quiz-field-row-large">
+              <label class="quiz-field year-picker">
+                <span>Год выпуска</span>
+                <input type="text" name="year" inputmode="numeric" maxlength="4" placeholder="Выберите год" autocomplete="off" />
+                <button class="year-toggle" type="button" aria-label="Выбрать год"></button>
+                <div class="year-menu" hidden></div>
+              </label>
+              <label class="quiz-field quiz-select">
+                <span>Пробег, тыс. км</span>
+                <select name="mileage">
+                  <option value="">Примерно</option>
+                  <option>до 50 000</option>
+                  <option>50 000 - 100 000</option>
+                  <option>100 000 - 200 000</option>
+                  <option>более 200 000</option>
+                </select>
+              </label>
+            </div>
+            <div class="quiz-actions quiz-actions-large">
+              <button class="btn btn-muted quiz-prev-btn" type="button">Назад</button>
+              <button class="btn btn-dark quiz-next-btn" type="button">Далее</button>
+            </div>
+          </div>
+
+          <div class="quiz-step" data-step="3">
+            <div class="quiz-heading">
+              <h3>Объем работы</h3>
+              <p>Сколько фар нужно обработать?</p>
+            </div>
+            <div class="quiz-options quiz-options-compact">
+              <button type="button" data-option="scope"><strong>Одна фара</strong><span>Работаем с одной фарой - если вторая в порядке или ремонт нужен только с одной стороны</span></button>
+              <button type="button" data-option="scope"><strong>Обе фары (комплект)</strong><span>Самый популярный вариант. Обе фары одновременно - равномерный свет и долгий результат</span></button>
+              <button type="button" data-option="scope"><strong>Фары + задние фонари</strong><span>Полное обновление световой оптики спереди и сзади - автомобиль выглядит как новый</span></button>
+              <button type="button" data-option="scope"><strong>Полный комплект</strong><span>Все источники света в автомобиле - фары, фонари, ДХО. Максимальный результат за один визит</span></button>
+            </div>
+            <div class="quiz-actions quiz-actions-large">
+              <button class="btn btn-muted quiz-prev-btn" type="button">Назад</button>
+              <button class="btn btn-dark quiz-next-btn" type="button">Далее</button>
+            </div>
+          </div>
+
+          <div class="quiz-step" data-step="4">
+            <div class="quiz-heading">
+              <h3>Куда отправить расчет?</h3>
+              <p>Менеджер уточнит детали и пришлет вам финальную стоимость</p>
+            </div>
+            <label class="quiz-field full">
+              <span>Введите ваше имя</span>
+              <input type="text" name="name" placeholder="Например: Иван" />
+            </label>
+            <div class="quiz-field-row quiz-field-row-large">
+              <label class="quiz-field">
+                <span>Введите номер для связи</span>
+                <input type="tel" name="phone" inputmode="tel" autocomplete="tel" value="+7 " placeholder="+7 (___) ___-__-__" />
+              </label>
+              <label class="quiz-field quiz-select">
+                <span>Мессенджер</span>
+                <select name="messenger">
+                  <option>Telegram</option>
+                  <option>WhatsApp</option>
+                  <option>Звонок</option>
+                </select>
+              </label>
+            </div>
+            <div class="quiz-actions quiz-actions-large">
+              <button class="btn btn-muted quiz-prev-btn" type="button">Назад</button>
+              <button class="btn btn-dark quiz-submit-btn" type="submit">Получить расчёт</button>
+            </div>
+            <p class="quiz-consent quiz-consent-large">Демонстрационный квиз: данные не отправляются. Используйте вымышленные имя и телефон.</p>
+          </div>
+
+          <div class="quiz-step quiz-success quiz-success-large" data-step="success">
+            <div class="success-icon" aria-hidden="true"></div>
+            <span>Демонстрация квиза</span>
+            <h3>Квиз пройден!</h3>
+            <p>Это демонстрационная версия. Данные не отправляются и не сохраняются.</p>
+          </div>
+        </form>
+      </section>
+
+      <section class="gallery-marquee" aria-label="Мини-галерея работ">
+        <div class="gallery-marquee-track">
+          <div class="gallery-marquee-set">
+            <img src="assets/figma/gallery-1.png" alt="Пример работы 1" />
+            <img src="assets/figma/gallery-2.png" alt="Пример работы 2" />
+            <img src="assets/figma/gallery-3.png" alt="Пример работы 3" />
+            <img src="assets/figma/gallery-4@2x.png" alt="Пример работы 4" />
+            <img src="assets/figma/gallery-5@2x.png" alt="Пример работы 5" />
+          </div>
+          <div class="gallery-marquee-set" aria-hidden="true">
+            <img src="assets/figma/gallery-1.png" alt="" />
+            <img src="assets/figma/gallery-2.png" alt="" />
+            <img src="assets/figma/gallery-3.png" alt="" />
+            <img src="assets/figma/gallery-4@2x.png" alt="" />
+            <img src="assets/figma/gallery-5@2x.png" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section split process" id="process">
+        <div class="section-title">
+          <p>[ Как мы работаем ]</p>
+          <h2>3 шага до идеального <br class="process-title-break" />света</h2>
+        </div>
+        <div class="steps">
+          <article class="number-card"><b>01</b><h3>Консультация и диагностика</h3><p>Осматриваем фары, фиксируем состояние и объясняем план работ. Стоимость фиксируется до начала ремонта</p></article>
+          <article class="number-card"><b>02</b><h3>Установка и восстановление</h3><p>Выполняем установку линз или восстановление оптики. Используем проверенные комплектующие и профессиональное оборудование</p></article>
+          <article class="number-card taller"><b>03</b><h3>Настройка и проверка</h3><p>Настраиваем свет на профессиональном стенде и проверяем работу фар. Передаём автомобиль с гарантией на выполненные работы</p></article>
+          <article class="start-card"><h3>Готовы начать?</h3><p>Рассчитайте стоимость работы прямо сейчас</p><a class="btn btn-dark wide" href="#quiz">Рассчитать стоимость</a></article>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="section-head right-label">
+          <h2>Результат говорит <br />сам за себя</h2>
+          <p>[ Что говорят клиенты ]</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-1.png" alt="" /></span><h3>Андрей<small>14 марта</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Замена стекол фар, запотевание фар, ремонт фар</em></p><blockquote>Все сделали быстро и качественно. Обратился за улучшением освещения, специалисты действительно отлично разбираются в своем деле. Очень доволен результатом, большое спасибо!</blockquote><a class="review-source" href="https://www.avito.ru/brands/f64f28324ee12c58cd83849b0c154c5b/all/predlozheniya_uslug?sellerId=92f6e8a142f4743f4d67ca944e70f6dd" target="_blank" rel="noopener noreferrer">Отзыв из Авито</a></article>
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-2.png" alt="" /></span><h3>Сергей<small>9 марта</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Установка Bi-LED линз, замена стекол, ремонт фар</em></p><blockquote>Ребята молодцы. Сделали мои фары идеальными. Быстро и качественно. По стоимости, как обговорили заранее, никаких "сюрпризов". Рекомендую!</blockquote><a class="review-source" href="https://www.avito.ru/brands/f64f28324ee12c58cd83849b0c154c5b/all/predlozheniya_uslug?sellerId=92f6e8a142f4743f4d67ca944e70f6dd" target="_blank" rel="noopener noreferrer">Отзыв из Авито</a></article>
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-3.png" alt="" /></span><h3>Лев Багратионов<small>5 марта</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Установка Bi-LED линз, замена стекол, ремонт фар</em></p><blockquote>Все супер, Иван все рассказал и объяснил, провели полную замену фар и линз, рекомендую</blockquote><a class="review-source" href="https://www.avito.ru/brands/f64f28324ee12c58cd83849b0c154c5b/all/predlozheniya_uslug?sellerId=92f6e8a142f4743f4d67ca944e70f6dd" target="_blank" rel="noopener noreferrer">Отзыв из Авито</a></article>
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-4.png" alt="" /></span><h3>Виктория<small>5 марта</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Установка Bi-LED линз, замена стекол, ремонт фар</em></p><blockquote>Рекомендую данную студию Автосвета. При ДТП пострадала фара на моем Mercedes, помогли сэкономить в 10 раз и сохранили родную. Утром отдала машину в ремонт, а вечером уже забрала</blockquote><a class="review-source" href="https://www.avito.ru/brands/f64f28324ee12c58cd83849b0c154c5b/all/predlozheniya_uslug?sellerId=92f6e8a142f4743f4d67ca944e70f6dd" target="_blank" rel="noopener noreferrer">Отзыв из Авито</a></article>
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-5.png" alt="" /></span><h3>Павел Шульский<small>21 января</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Замена стекол фар, запотевание фар, ремонт фар</em></p><blockquote>Обращался в студию автосвета для полной доработки штатных фар, на Ауди А8. Работа выполнена аккуратно, в точные сроки, без следов вмешательства, после мойки ничего не запотевает, свет ровный и яркий, маски покрашены в черный. Рекомендую кто желает доработать оптику профессионально.</blockquote><a class="review-source" href="https://yandex.by/maps/org/laytos/183519217330/?indoorLevel=1&ll=37.558643%2C55.742727&z=17" target="_blank" rel="noopener noreferrer">Отзыв из Яндекса</a></article>
+          <article class="review"><div><span class="avatar"><img src="assets/figma/review-avatar-6.png" alt="" /></span><h3>Татьяна Воронова<small>28 февраля</small></h3></div><p class="stars"><img src="assets/figma/review-stars.svg" alt="5 звёзд" /><em>Установка Bi-LED линз, замена стекол, ремонт фар</em></p><blockquote>Отличная студия Лайтос автосвет, работают профессионалы, все объяснили, предложили несколько вариантов улучшения света на разный бюджет, утром отдала авто и вечером уже готово, я очень рада что обратилась именно сюда🤝 свет у меня просто огонь🔥кто думает, не раздумывайте - делайте и точно останетесь довольны👍🏻</blockquote><a class="review-source" href="https://yandex.by/maps/org/laytos/183519217330/?indoorLevel=1&ll=37.558643%2C55.742727&z=17" target="_blank" rel="noopener noreferrer">Отзыв из Яндекса</a></article>
+        </div>
+        <div class="review-actions">
+          <a class="btn btn-dark" href="https://yandex.by/maps/org/laytos/183519217330/?indoorLevel=1&ll=37.558643%2C55.742727&z=17" target="_blank" rel="noopener noreferrer">Читать больше на Яндекс.Картах</a>
+        </div>
+      </section>
+
+      <section class="section contacts" id="contacts">
+        <div class="section-head right-label">
+          <h2>Свяжитесь с нами - <br />мы рядом</h2>
+          <p>[ Где нас найти ]</p>
+        </div>
+        <div class="map-shell">
+          <a class="map-background-link" href="https://yandex.ru/maps/?text=Москва%2C%20Киевская%2014" target="_blank" rel="noopener noreferrer" aria-label="Открыть расположение студии на карте"><img class="yandex-map clean-map" src="assets/figma/contact-map-clean.svg" alt="Карта района студии на Киевской улице" /></a><a class="map-attribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>
+          <div class="map-info-card">
+            <div class="map-status is-open" data-open-status aria-live="polite">
+              <span class="map-status-dot" aria-hidden="true"></span>
+              <span data-open-status-text>Сейчас открыто</span>
+            </div>
+            <div class="map-info-list">
+              <div><span class="map-icon map-icon-phone" aria-hidden="true"></span><a href="tel:+79857000111">+7 (985) 700-01-11</a></div>
+              <div><span class="map-icon map-icon-time" aria-hidden="true"></span><span>Ежедневно с 9:00 до 21:00</span></div>
+              <div><span class="map-icon map-icon-pin" aria-hidden="true"></span><span>Москва, ул. Киевская 14</span></div>
+            </div>
+            <div class="map-socials">
+              <a href="https://wa.me/79857000111" target="_blank" rel="noopener noreferrer"><span class="map-social-icon whatsapp" aria-hidden="true"></span>Написать в WhatsApp</a>
+              <a href="https://t.me/+79857000111" target="_blank" rel="noopener noreferrer"><span class="map-social-icon telegram" aria-hidden="true"></span>Написать в Telegram</a>
+            </div>
+            <a class="btn btn-dark map-cta" href="#quiz">Рассчитать стоимость</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/figma/logo-dark.png" alt="ЛайтОС" />
+          <p>Студия автосвета, специализирующаяся на ремонте фар и тюнинге автомобильной оптики</p>
+        </div>
+        <div class="footer-cols">
+          <div><p>[ Режим работы ]</p><b>Ежедневно с 9:00 до 21:00</b><p>[ Адрес студии ]</p><b>Москва, ул. Киевская 14</b><p>[ Контактный номер ]</p><a href="tel:+79857000111">+7 (985) 700-01-11</a></div>
+          <div><p>[ Навигация ]</p><a href="#services">Услуги</a><a href="#portfolio">Пример работ</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></div>
+          <div><p>[ Реквизиты ]</p><b>ИП Воронов Иван Маркович</b><b>ОГРНИП 325670000048881</b><b>ИНН 673204924977</b></div>
+        </div>
+        <div class="footer-bottom">
+          <span>Все права защищены, 2026</span>
+          <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>
+          <a href="personal-data-consent.html" target="_blank" rel="noopener noreferrer">Согласие на обработку персональных данных</a>
+          <a href="https://t.me/anasstasees" target="_blank" rel="noopener noreferrer">Разработка сайта</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="quiz-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+      <div class="quiz-modal-backdrop" data-quiz-modal-close></div>
+      <div class="quiz-modal-card" role="document">
+        <button class="quiz-modal-close" type="button" aria-label="Закрыть квиз" data-quiz-modal-close></button>
+        <div class="quiz-modal-content"></div>
+      </div>
+    </div>
+
+    <div class="lightbox case-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="case-modal-title">
+      <button class="case-modal-close" type="button" aria-label="Закрыть">×</button>
+      <div class="case-modal-card" role="document">
+        <div class="case-modal-info">
+          <h2 id="case-modal-title"></h2>
+          <div class="case-modal-section">
+            <h3>С чем пришли</h3>
+            <p data-case-problem></p>
+          </div>
+          <div class="case-modal-section">
+            <h3>Что сделали</h3>
+            <p data-case-work></p>
+          </div>
+          <div class="case-modal-section">
+            <h3>Результат</h3>
+            <p data-case-result></p>
+          </div>
+        </div>
+        <div class="case-modal-media">
+          <img data-case-image src="" alt="" />
+          <div class="case-modal-arrows" aria-label="Переключить кейс">
+            <button class="case-modal-arrow" type="button" data-case-prev aria-label="Предыдущее фото"></button>
+            <button class="case-modal-arrow next" type="button" data-case-next aria-label="Следующее фото"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="photo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фото работы">
+      <button class="photo-modal-close" type="button" aria-label="Закрыть фото"></button>
+      <div class="photo-modal-stage" role="document">
+        <img data-photo-modal-image src="" alt="" />
+        <div class="photo-modal-arrows" aria-label="Переключить фото">
+          <button class="photo-modal-arrow" type="button" data-photo-modal-prev aria-label="Предыдущее фото"></button>
+          <button class="photo-modal-arrow next" type="button" data-photo-modal-next aria-label="Следующее фото"></button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js?v=portfolio-20261202"></script>
+  </body>
+</html>
